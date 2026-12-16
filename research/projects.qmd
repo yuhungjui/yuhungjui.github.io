@@ -7,6 +7,7 @@ listing:
     - projects/weather_climate/index.qmd
     - projects/ml/index.qmd
     - projects/radiosonde/index.qmd
+    - projects/overcast/index.qmd
   type: grid
   sort: none
   grid-columns: 2
