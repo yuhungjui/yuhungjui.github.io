@@ -6,6 +6,7 @@ listing:
   contents:
     - projects/weather_climate/index.qmd
     - projects/ml/index.qmd
+    - projects/incus/index.qmd
     - projects/overcast/index.qmd
     - projects/radiosonde/index.qmd
   type: grid

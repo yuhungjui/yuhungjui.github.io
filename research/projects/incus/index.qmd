@@ -1,0 +1,34 @@
+---
+title: "Satellite Ground-Track Prediction for the INCUS Mission"
+format: html
+image: featured.png
+page-layout: article
+---
+
+---
+
+![INCUS Ground Tracks and Overpasses with SPC Convective Outlooks.](featured.png)
+
+---
+
+A satellite in low Earth orbit observes a storm only when it passes overhead. For missions that study short-lived phenomena such as convective storms, knowing in advance where and when the satellite will fly is essential for planning coordinated observations, preparing calibration and validation activities, and interpreting what the satellite observed. When the orbit does not repeat on a fixed ground-track grid, this information cannot be read from a static schedule. It has to be computed from the most recent orbit predictions.
+
+This research supports NASA's [INCUS (Investigation of Convective Updrafts)](https://incus.colostate.edu/) mission, led by Colorado State University and selected through NASA's Earth Venture Mission-3 program. INCUS aims to understand why, when, and where tropical convective storms form, and why only some of them produce extreme weather. The mission consists of three SmallSats flying in tight coordination, each carrying a Ka-band radar, with a microwave radiometer on the middle satellite. The satellites are separated by 30 and 90 seconds, so changes in radar reflectivity between them can be used to estimate convective mass flux, the vertical transport of air and water within storms. INCUS is scheduled to launch in 2027.
+
+Within this effort, I developed 4-ORBIT, a Level-4 data product that converts the INCUS ephemeris into satellite ground tracks. 4-ORBIT reads the daily SPICE ephemeris files, which cover the previous 7 days (reconstructed) and the next 30 days (predicted), computes the spacecraft position in an Earth-fixed reference frame, and converts it to latitude, longitude, and altitude along the orbit. The product is implemented as a lightweight Python package with several outputs:
+
+- ground-track tables with time, latitude, longitude, and altitude for downstream processing;
+- ground-track files formatted for CIRA's [SLIDER](https://rammb-slider.cira.colostate.edu/) (Satellite Loop Interactive Data Explorer in Real-time) web interface;
+- ground-track maps for quick-look visualization and planning.
+
+Because 4-ORBIT relies only on standard SPICE ephemeris files, the same workflow can be applied to other satellites.
+
+Ongoing work focuses on connecting the ground tracks with forecast and observational information. This includes flagging overpasses that coincide with NOAA Storm Prediction Center (SPC) convective outlooks, so that passes over forecast severe weather can be identified in advance. It also includes integrating INCUS ground tracks into the SLIDER interface of CIRA's [OVERCAST](https://overcast-dev.cira.colostate.edu/) project, where the workflow has been tested with EarthCARE ground tracks. Once INCUS is in orbit, this connection will place each overpass alongside real-time geostationary imagery, retrievals, and nowcasting products, and will support an archive of INCUS measurements co-located with OVERCAST cloud data.
+
+Together, these efforts aim to turn orbit predictions into practical information about where and when INCUS observes convection, supporting mission planning, calibration and validation, coordination with other satellite missions, and the scientific interpretation of INCUS observations.
+
+---
+
+## References
+
+<!-- Add the 4-ORBIT ATBD, a conference presentation, or a data citation when one is publicly available. -->
