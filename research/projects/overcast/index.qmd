@@ -1,5 +1,5 @@
 ---
-title: "Cloud-Free Line of Sight and Atmospheric Visibility"
+title: "Deterministic Cloud-Free Line-of-Sight and Atmospheric Visibility"
 format: html
 image: featured.png
 page-layout: article
