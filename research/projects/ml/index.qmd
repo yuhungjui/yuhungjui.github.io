@@ -23,7 +23,7 @@ Together, these approaches provide new insights into how cloud- and storm-relate
 
 ---
 
-## Related Works
+## References
 
 Dongwei Chen, Emily J. King, **H. Yu**, 2026: Taylor Diagram and Wasserstein Distance for Model Evaluation. (submitted to *Sampling Theory, Signal Processing, and Data Analysis*) [{{< ai arxiv >}}](https://arxiv.org/abs/2609.17950)
 

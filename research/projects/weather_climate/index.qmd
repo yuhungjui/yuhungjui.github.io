@@ -27,7 +27,7 @@ Research topics include,
 
 ---
 
-## Related Works
+## References
 
 Tianqi Zuo, Alison D. Nugent, Angela K. Rowe, Kristen L. Rasmussen, **H. Yu**, 2026: Climatology of Taiwan's Heavy Rainfall Events and Associated Storm Types. (submitted to *Monthly Weather Review*)
 

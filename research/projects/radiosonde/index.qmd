@@ -56,7 +56,7 @@ Research topics include
 
 ---
 
-## Related Works
+## References
 
 Kuo, H.-C., T.-S. Yo, **H. Yu**, S.-H. Su, C.-H. Liu, P.-H. Lin, 2025: Data quality control and calibration for Mini-Radiosonde System “Storm Tracker” in Taiwan. *Journal of the Meteorological Society of Japan Ser II (気象集誌 第2輯)*, **103(5)**, 573–593. [{{< ai doi >}}](https://doi.org/10.2151/jmsj.2025-029)
 

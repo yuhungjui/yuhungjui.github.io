@@ -1,0 +1,34 @@
+---
+title: "Cloud-Free Line of Sight and Atmospheric Visibility"
+format: html
+image: featured.png
+page-layout: article
+---
+
+---
+
+![The D-CFLOS line-of-sight kernel: a line of sight is sampled through a 3D cloud field until it reaches its target, is blocked by cloud or terrain, or leaves the data domain.](featured.png)
+
+---
+
+Whether an observer can see a target through the clouds is a basic question for aviation, optical remote sensing, satellite missions, and solar energy. This quantity, the cloud-free line of sight (CFLOS), depends on the three-dimensional (3D) structure of clouds along a specific viewing path. Conventional two-dimensional cloud products and cloud climatologies do not provide this information.
+
+This research is part of the [OVERCAST (Optical Variability Evaluation of Regional Cloud Asymmetries in Space and Time)](https://overcast-dev.cira.colostate.edu/) project, funded by the Office of Naval Research (ONR) at the Cooperative Institute for Research in the Atmosphere (CIRA). The project develops satellite-based methods to resolve the 3D structure of clouds and to translate it into information about atmospheric visibility. A key foundation is CIRA's near-real-time global 3D cloud analysis, which combines retrievals from geostationary and low-Earth-orbit satellites to describe hourly cloud phase and cloud water content from the surface to 20 km.
+
+Within this effort, I am developing the Deterministic Cloud-Free Line of Sight (D-CFLOS) framework. Instead of estimating the probability of a clear view, D-CFLOS traces lines of sight directly through the 3D cloud field. For each line of sight, it determines whether the view is blocked, where and by what (cloud phase or terrain), and how much light is transmitted along the path. The framework is implemented as a Python toolbox with multiple modules:
+
+- point-to-point and point-to-direction modules for single lines of sight;
+- an area-to-point module that maps which parts of an airspace have a clear view of a target;
+- a total-sky-imager module that acts as a virtual all-sky camera and estimates cloud cover over the sky dome.
+
+Each analysis is defined in a single configuration file, and the framework is designed to work with other 3D atmospheric datasets, including numerical model output.
+
+Ongoing work focuses on the physical realism and evaluation of the D-CFLOS estimates. This includes using machine-learning-based cloud water content profiles to better represent in-cloud transmittance, computing optical depth along the solar path for cloud illumination and shading, and estimating contrast-based visibility. It also includes comparing the virtual sky-camera output with ground-based all-sky camera images. Applying the framework to forecast cloud fields from numerical models would extend D-CFLOS from analysis to nowcasting and forecasting.
+
+Together, these efforts aim to turn 3D cloud analyses into line-of-sight information that users can act on directly, supporting applications such as aviation site surveys, search and rescue, and solar energy studies.
+
+---
+
+## References
+
+**Yu, H.**, J. M. Haynes, Y.-J. Noh, R. DeMaria, B. J. Daub, S. D. Miller, 2027: D-CFLOS: A Generalized Framework for Deterministic Cloud-Free Line-of-Sight Analysis on Three-Dimensional Cloud Datasets. *107th AMS Annual Meeting (2027)*, Denver, CO, Poster 178.
